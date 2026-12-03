@@ -34,4 +34,6 @@ This is not a catalogue of millions of tracks. It will not tell you what to list
 
 **[Download CorePlayer](https://github.com/stanochillart/CorePlayer/releases/download/v1.4/CorePlayer-1.4.apk)**
 
+Pro bono (free of charge). Source is not published. See LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)

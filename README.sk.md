@@ -34,4 +34,6 @@ Nie je to katalóg miliónov skladieb. Neodporúča ti, čo máš počúvať. Ne
 
 **[Stiahnuť CorePlayer](https://github.com/stanochillart/CorePlayer/releases/download/v1.4/CorePlayer-1.4.apk)**
 
+Pro bono (zadarmo). Zdroják sa nepublikuje. Pozri LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)
